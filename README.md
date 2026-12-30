@@ -1,5 +1,5 @@
 # test
 
-version: emma-1
+version: emma-2
 hello world
 hello everyone
